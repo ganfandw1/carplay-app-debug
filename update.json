@@ -1,26 +1,26 @@
 {
   "packageName": "com.ganfandw.carplay",
-  "version": "20261204-1",
-  "versionCode": 2026120401,
-  "fileName": "CarPlay-20261204-1.apk",
-  "size": 16226845,
-  "sha256": "6d31ee391403bb0de6aad0d275d643df55f940bbb87babc6300825aa009ad66a",
-  "downloadUrl": "https://gh-proxy.com/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261204-1-3f86d9a1ddcbcedb/CarPlay-20261204-1.apk",
-  "note": "1. 更新和下载换到 GitHub，链接走加速。\n2. 手机连车机热点，扫码就能推送 APK。连点「软件更新」十次可更换更新地址。\n3. 可以修改 iPhone「我的车」里显示的 CarPlay 名称。\n4. 调整部分安卓 9 车机切歌跳回原车蓝牙的问题。",
-  "updatedAt": "2026-12-04 12:27:44",
-  "releasePage": "https://github.com/ganfandw2/carplay-app-debug/releases/tag/v20261204-1-3f86d9a1ddcbcedb",
+  "version": "20261204-2",
+  "versionCode": 2026120402,
+  "fileName": "CarPlay-20261204-2.apk",
+  "size": 16226847,
+  "sha256": "d4b9c27af0fd8c2e2fb122aab813d4b14d928731589520f057af937dd6b3d831",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261204-2-d8642381f3813083/CarPlay-20261204-2.apk",
+  "note": "1. 应用图标预览移到「图标样式」左侧，点整行就能切换。\n2. 更新检测和 APK 下载改用 gh-proxy.org 加速。",
+  "updatedAt": "2026-12-04 13:49:43",
+  "releasePage": "https://github.com/ganfandw2/carplay-app-debug/releases/tag/v20261204-2-d8642381f3813083",
   "downloads": {
     "public": {
-      "fileName": "CarPlay-20261204-1.apk",
-      "size": 16226845,
-      "sha256": "6d31ee391403bb0de6aad0d275d643df55f940bbb87babc6300825aa009ad66a",
-      "downloadUrl": "https://gh-proxy.com/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261204-1-3f86d9a1ddcbcedb/CarPlay-20261204-1.apk"
+      "fileName": "CarPlay-20261204-2.apk",
+      "size": 16226847,
+      "sha256": "d4b9c27af0fd8c2e2fb122aab813d4b14d928731589520f057af937dd6b3d831",
+      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261204-2-d8642381f3813083/CarPlay-20261204-2.apk"
     },
     "oem": {
-      "fileName": "CarPlay-20261204-1-oem.apk",
-      "size": 16227080,
-      "sha256": "64028c9dd5b32b9a3f6957dfe5ae2472f406487987c478a4423e6202c10d10fc",
-      "downloadUrl": "https://gh-proxy.com/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261204-1-3f86d9a1ddcbcedb/CarPlay-20261204-1-oem.apk"
+      "fileName": "CarPlay-20261204-2-oem.apk",
+      "size": 16227086,
+      "sha256": "af1f552a44e734ccb4d73b1921053289f01356ec92a0713d1f11bff1209145ae",
+      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261204-2-d8642381f3813083/CarPlay-20261204-2-oem.apk"
     }
   },
   "installPassword": {
