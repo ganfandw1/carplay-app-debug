@@ -1,0 +1,32 @@
+{
+  "packageName": "com.ganfandw.carplay",
+  "version": "20261204-1",
+  "versionCode": 2026120401,
+  "fileName": "CarPlay-20261204-1.apk",
+  "size": 16226845,
+  "sha256": "6d31ee391403bb0de6aad0d275d643df55f940bbb87babc6300825aa009ad66a",
+  "downloadUrl": "https://gh-proxy.com/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261204-1-3f86d9a1ddcbcedb/CarPlay-20261204-1.apk",
+  "note": "1. 更新和下载换到 GitHub，链接走加速。\n2. 手机连车机热点，扫码就能推送 APK。连点「软件更新」十次可更换更新地址。\n3. 可以修改 iPhone「我的车」里显示的 CarPlay 名称。\n4. 调整部分安卓 9 车机切歌跳回原车蓝牙的问题。",
+  "updatedAt": "2026-12-04 12:27:44",
+  "releasePage": "https://github.com/ganfandw2/carplay-app-debug/releases/tag/v20261204-1-3f86d9a1ddcbcedb",
+  "downloads": {
+    "public": {
+      "fileName": "CarPlay-20261204-1.apk",
+      "size": 16226845,
+      "sha256": "6d31ee391403bb0de6aad0d275d643df55f940bbb87babc6300825aa009ad66a",
+      "downloadUrl": "https://gh-proxy.com/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261204-1-3f86d9a1ddcbcedb/CarPlay-20261204-1.apk"
+    },
+    "oem": {
+      "fileName": "CarPlay-20261204-1-oem.apk",
+      "size": 16227080,
+      "sha256": "64028c9dd5b32b9a3f6957dfe5ae2472f406487987c478a4423e6202c10d10fc",
+      "downloadUrl": "https://gh-proxy.com/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261204-1-3f86d9a1ddcbcedb/CarPlay-20261204-1-oem.apk"
+    }
+  },
+  "installPassword": {
+    "algo": "SHA-256",
+    "salt": "9b24c7e2249e7b5c4101b4809decd04f",
+    "hash": "125951d3274d63dc37905cec645787c5890138d97ede9fdf42a00e3c0fbeda71",
+    "hint": "抖音关注粉丝群获取最新密码"
+  }
+}
