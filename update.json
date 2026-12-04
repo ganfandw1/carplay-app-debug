@@ -6,7 +6,7 @@
   "size": 16243218,
   "sha256": "1a1ab9831dba7039ca4bd7a9761770e9674adf8f12a337b6f0fc4870a9ab7dfc",
   "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261204-12-5ba9bd2044b1dae2/CarPlay-20261204-12.apk",
-  "note": "改善部分车机首次连接时仪表飞屏被原车导航收回的问题。当副屏仍在出画面而车厂投屏状态持续回落时，自动重新申请仪表显示。",
+  "note": "1. 更新迁到 GitHub，支持扫码推送 APK 和更换更新地址。\n2. 优化无线音频，减少导航播报卡顿和尾音缺字。\n3. 修复部分安卓 9 车机切歌跳回蓝牙、底栏和侧栏黑边。\n4. 图标预览移到左侧，支持自定义 CarPlay 名称和识别异名 MFi 文件。\n5. Flyme Auto、银河 OS 优化休眠唤醒和电源日志，Flyme 增加点火联动。\n6. 首连仪表飞屏被收回时，自动补发显示请求。",
   "updatedAt": "2026-12-04 22:40:20",
   "releasePage": "https://github.com/ganfandw2/carplay-app-debug/releases/tag/v20261204-12-5ba9bd2044b1dae2",
   "downloads": {
