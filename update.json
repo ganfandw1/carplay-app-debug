@@ -1,26 +1,26 @@
 {
   "packageName": "com.ganfandw.carplay",
-  "version": "20261205-1",
-  "versionCode": 2026120501,
-  "fileName": "CarPlay-20261205-1.apk",
-  "size": 16243233,
-  "sha256": "9f6b9d03ae2006688f7ea7515f2e70bdb091726599885808107cc6bfecdff0c0",
-  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261205-1-6575ad26e72607ba/CarPlay-20261205-1.apk",
-  "note": "1. 修复 Flyme Auto 锁车休眠后再次上车时，关闭「开机自启动」仍可能自动打开 CarPlay 的问题。",
-  "updatedAt": "2026-12-05 10:10:09",
-  "releasePage": "https://github.com/ganfandw2/carplay-app-debug/releases/tag/v20261205-1-6575ad26e72607ba",
+  "version": "20261205-2",
+  "versionCode": 2026120502,
+  "fileName": "CarPlay-20261205-2.apk",
+  "size": 16243225,
+  "sha256": "8940694af1ebc6a8bbc89eef6bb6deb100cc5ef580beb434afa3c4992ef75d43",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261205-2-c71a65a4219aa1db/CarPlay-20261205-2.apk",
+  "note": "1. 修复 Flyme Auto 关闭「开机自启动」后，再次上车仍可能自动打开 CarPlay 的问题。\n2. 360 全景和倒车影像优先显示。车机交回焦点后恢复 CarPlay，直接复用已有画面。",
+  "updatedAt": "2026-12-05 11:18:59",
+  "releasePage": "https://github.com/ganfandw2/carplay-app-debug/releases/tag/v20261205-2-c71a65a4219aa1db",
   "downloads": {
     "public": {
-      "fileName": "CarPlay-20261205-1.apk",
-      "size": 16243233,
-      "sha256": "9f6b9d03ae2006688f7ea7515f2e70bdb091726599885808107cc6bfecdff0c0",
-      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261205-1-6575ad26e72607ba/CarPlay-20261205-1.apk"
+      "fileName": "CarPlay-20261205-2.apk",
+      "size": 16243225,
+      "sha256": "8940694af1ebc6a8bbc89eef6bb6deb100cc5ef580beb434afa3c4992ef75d43",
+      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261205-2-c71a65a4219aa1db/CarPlay-20261205-2.apk"
     },
     "oem": {
-      "fileName": "CarPlay-20261205-1-oem.apk",
-      "size": 16243459,
-      "sha256": "bd3e6a3a203b8895e2b8e6265b3617bbb041743c951325da5f485eefe4115c7e",
-      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261205-1-6575ad26e72607ba/CarPlay-20261205-1-oem.apk"
+      "fileName": "CarPlay-20261205-2-oem.apk",
+      "size": 16243468,
+      "sha256": "25c1b7f7a77cd624f878e26a9926e983a9bba3cb86ad5a8c00e0f43a601a8fb1",
+      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261205-2-c71a65a4219aa1db/CarPlay-20261205-2-oem.apk"
     }
   },
   "installPassword": {
