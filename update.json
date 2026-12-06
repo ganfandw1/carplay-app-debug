@@ -25,8 +25,8 @@
   },
   "installPassword": {
     "algo": "SHA-256",
-    "salt": "9b24c7e2249e7b5c4101b4809decd04f",
-    "hash": "125951d3274d63dc37905cec645787c5890138d97ede9fdf42a00e3c0fbeda71",
+    "salt": "3620373be4898745aff4bf9393e6d11e",
+    "hash": "07c4cc27c8fdc49dde2ed6255111dd6ef8209a4f20a85474bc15e6f158b454b1",
     "hint": "抖音搜干饭人大王，首页粉丝群获取密码"
   }
 }
