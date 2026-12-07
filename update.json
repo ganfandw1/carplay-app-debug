@@ -1,26 +1,26 @@
 {
   "packageName": "com.ganfandw.carplay",
-  "version": "20261207-2",
-  "versionCode": 2026120702,
-  "fileName": "CarPlay-20261207-2.apk",
-  "size": 16308884,
-  "sha256": "82874d9b0a0c9deef2c13530d445b522aa0efda91773733135ad8f6331c6198c",
-  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261207-2-d8168d112198c56e/CarPlay-20261207-2.apk",
-  "note": "1. 麦克风自测支持选择音源、录音和回放。可手动保存音源，下次连接 CarPlay 后生效。\n2. 修正通话上行的采集节奏和有线 PCM 包长，校正下行 Opus 时间戳并支持短音频包。\n3. 修复部分 Android 9 车机显示连接失败提示时的闪退。",
-  "updatedAt": "2026-12-07 17:25:40",
-  "releasePage": "https://github.com/ganfandw2/carplay-app-debug/releases/tag/v20261207-2-d8168d112198c56e",
+  "version": "20261207-3",
+  "versionCode": 2026120703,
+  "fileName": "CarPlay-20261207-3.apk",
+  "size": 16308876,
+  "sha256": "e7d39708aa111a49d4d4f9bb764608e7d2e8ebaa0b52eedea53225709e9c952b",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261207-3-c63ed35afeb8d266/CarPlay-20261207-3.apk",
+  "note": "1. 仪表投屏中可开启地图原版导航指引，显示 iPhone 提供的地图和导航卡片。\n2. 可在原版飞屏设置中调整卡片位置、限速、指南针和预计到达时间。",
+  "updatedAt": "2026-12-07 22:13:56",
+  "releasePage": "https://github.com/ganfandw2/carplay-app-debug/releases/tag/v20261207-3-c63ed35afeb8d266",
   "downloads": {
     "public": {
-      "fileName": "CarPlay-20261207-2.apk",
-      "size": 16308884,
-      "sha256": "82874d9b0a0c9deef2c13530d445b522aa0efda91773733135ad8f6331c6198c",
-      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261207-2-d8168d112198c56e/CarPlay-20261207-2.apk"
+      "fileName": "CarPlay-20261207-3.apk",
+      "size": 16308876,
+      "sha256": "e7d39708aa111a49d4d4f9bb764608e7d2e8ebaa0b52eedea53225709e9c952b",
+      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261207-3-c63ed35afeb8d266/CarPlay-20261207-3.apk"
     },
     "oem": {
-      "fileName": "CarPlay-20261207-2-oem.apk",
+      "fileName": "CarPlay-20261207-3-oem.apk",
       "size": 16309113,
-      "sha256": "af50389c6ff475fd05423b42c0ab6324213c3d6bd29730ad2de04bdaebbb24e3",
-      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261207-2-d8168d112198c56e/CarPlay-20261207-2-oem.apk"
+      "sha256": "d4ce43c24ad62c2d50a436aa9719b8aa77ab6610ed1f9c110ddd8db706625679",
+      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261207-3-c63ed35afeb8d266/CarPlay-20261207-3-oem.apk"
     }
   },
   "installPassword": {
