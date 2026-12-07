@@ -1,26 +1,26 @@
 {
   "packageName": "com.ganfandw.carplay",
-  "version": "20261206-9",
-  "versionCode": 2026120609,
-  "fileName": "CarPlay-20261206-9.apk",
-  "size": 16292499,
-  "sha256": "7d7a40c605764d4f4d810cdd0ae92f7511dbded5af23f733ecc3b58c24051327",
-  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261206-9-c8d69235befd8196/CarPlay-20261206-9.apk",
-  "note": "1. 有线连接优先使用内核 NCM，按 iPhone 实际枚举的 USB 描述符尝试一次备用配置。\n2. 内核通道不可用时才申请 VPN 授权并尝试建立备用通道。",
-  "updatedAt": "2026-12-06 21:56:01",
-  "releasePage": "https://github.com/ganfandw2/carplay-app-debug/releases/tag/v20261206-9-c8d69235befd8196",
+  "version": "20261207-1",
+  "versionCode": 2026120701,
+  "fileName": "CarPlay-20261207-1.apk",
+  "size": 16292497,
+  "sha256": "615c3770f7e8272b3617846908720de5e40628439c976c9640918acb921b37a5",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261207-1-9ca3ae15526e3544/CarPlay-20261207-1.apk",
+  "note": "1. 统一连接失败提示，明确蓝牙配对、无线网络及有线连接的处理方法。\n2. 连接期间滚动保存最多 32 MiB 系统日志，并随诊断报告导出。",
+  "updatedAt": "2026-12-07 09:10:44",
+  "releasePage": "https://github.com/ganfandw2/carplay-app-debug/releases/tag/v20261207-1-9ca3ae15526e3544",
   "downloads": {
     "public": {
-      "fileName": "CarPlay-20261206-9.apk",
-      "size": 16292499,
-      "sha256": "7d7a40c605764d4f4d810cdd0ae92f7511dbded5af23f733ecc3b58c24051327",
-      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261206-9-c8d69235befd8196/CarPlay-20261206-9.apk"
+      "fileName": "CarPlay-20261207-1.apk",
+      "size": 16292497,
+      "sha256": "615c3770f7e8272b3617846908720de5e40628439c976c9640918acb921b37a5",
+      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261207-1-9ca3ae15526e3544/CarPlay-20261207-1.apk"
     },
     "oem": {
-      "fileName": "CarPlay-20261206-9-oem.apk",
-      "size": 16292731,
-      "sha256": "c236b00e1384d7098f00678cfd9368f237344a87d44a3abd94eefc600f5a5bd5",
-      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261206-9-c8d69235befd8196/CarPlay-20261206-9-oem.apk"
+      "fileName": "CarPlay-20261207-1-oem.apk",
+      "size": 16292745,
+      "sha256": "ea2648174f0068490a6c7dd962a101f1d3d75d06d736c3fafce48a60a72c8bff",
+      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261207-1-9ca3ae15526e3544/CarPlay-20261207-1-oem.apk"
     }
   },
   "installPassword": {
