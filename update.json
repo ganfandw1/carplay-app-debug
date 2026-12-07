@@ -6,7 +6,7 @@
   "size": 16292497,
   "sha256": "615c3770f7e8272b3617846908720de5e40628439c976c9640918acb921b37a5",
   "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261207-1-9ca3ae15526e3544/CarPlay-20261207-1.apk",
-  "note": "1. 统一连接失败提示，明确蓝牙配对、无线网络及有线连接的处理方法。\n2. 连接期间滚动保存最多 32 MiB 系统日志，并随诊断报告导出。",
+  "note": "1. 统一连接失败提示，明确蓝牙配对、无线网络及有线连接的处理方法。\n2. 连接期间滚动保存最多 32 MB 系统日志，并随诊断报告导出。",
   "updatedAt": "2026-12-07 09:10:44",
   "releasePage": "https://github.com/ganfandw2/carplay-app-debug/releases/tag/v20261207-1-9ca3ae15526e3544",
   "downloads": {
