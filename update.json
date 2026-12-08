@@ -6,7 +6,7 @@
   "size": 16308894,
   "sha256": "902f03a697cf17982789802d6fdd62cfc05d227b031117b81392c64d3d83fa81",
   "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261208-1-8a1add084ec7def4/CarPlay-20261208-1.apk",
-  "note": "1. 地图原版飞屏指引支持同步调整仪表安全区四边。边距范围为 0–30%，初始值为 10%，已保存的设置继续生效。\n2. Wi-Fi Direct 优先复用可用的 CarPlay 组，普通 Wi-Fi 的断开与恢复在后台处理。",
+  "note": "1. 新增仪表原版导航指引的安全区调节。\n2. 修复 Wi-Fi Direct 连接时的多余等待。",
   "updatedAt": "2026-12-08 09:07:35",
   "releasePage": "https://github.com/ganfandw2/carplay-app-debug/releases/tag/v20261208-1-8a1add084ec7def4",
   "downloads": {
