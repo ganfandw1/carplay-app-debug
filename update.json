@@ -6,7 +6,7 @@
   "size": 16308883,
   "sha256": "4aae9b49296d8c4928d13aa28523370ae11a85aa41d7e6fe150f65bdd0f90d17",
   "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261208-2-02b777f3d6d21e82/CarPlay-20261208-2.apk",
-  "note": "修复麦克风自测回放声道。",
+  "note": "1. 修复麦克风自测回放声道。\n2. 新增仪表原版导航指引的安全区调节。\n3. 修复 Wi-Fi Direct 连接时的多余等待。",
   "updatedAt": "2026-12-08 10:44:15",
   "releasePage": "https://github.com/ganfandw2/carplay-app-debug/releases/tag/v20261208-2-02b777f3d6d21e82",
   "downloads": {
