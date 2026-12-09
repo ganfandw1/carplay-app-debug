@@ -1,32 +1,32 @@
 {
   "packageName": "com.ganfandw.carplay",
-  "version": "20261208-2",
-  "versionCode": 2026120802,
-  "fileName": "CarPlay-20261208-2.apk",
-  "size": 16308883,
-  "sha256": "4aae9b49296d8c4928d13aa28523370ae11a85aa41d7e6fe150f65bdd0f90d17",
-  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261208-2-02b777f3d6d21e82/CarPlay-20261208-2.apk",
-  "note": "1. 修复麦克风自测回放声道。\n2. 新增仪表原版导航指引的安全区调节。\n3. 修复 Wi-Fi Direct 连接时的多余等待。",
-  "updatedAt": "2026-12-08 10:44:15",
-  "releasePage": "https://github.com/ganfandw2/carplay-app-debug/releases/tag/v20261208-2-02b777f3d6d21e82",
+  "version": "20261209-7",
+  "versionCode": 2026120907,
+  "fileName": "CarPlay-20261209-7.apk",
+  "size": 16325274,
+  "sha256": "fab29a81093f30f0206764c2c2de513267a38545bba03a38f6914d344c997243",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261209-7-0edf36cf65e2f4df/CarPlay-20261209-7.apk",
+  "note": "1. 修复部分车机无线 CarPlay 连接慢。\n2. 修复短时熄火后重新连接无线 CarPlay 时黑屏。\n3. 新增 iPhone 地图飞屏原版与自绘导航指引切换。\n4. 新增自绘导航指引的到达时间开关。\n5. 修复隐藏到达时间后导航卡片与车道指引的圆角显示。\n6. 新增 VF11-A2 仪表飞屏拦截适配。\n7. 修复 MFi 认证文件读取失败时缺少目录提示。",
+  "updatedAt": "2026-12-09 20:14:18",
+  "releasePage": "https://github.com/ganfandw2/carplay-app-debug/releases/tag/v20261209-7-0edf36cf65e2f4df",
   "downloads": {
     "public": {
-      "fileName": "CarPlay-20261208-2.apk",
-      "size": 16308883,
-      "sha256": "4aae9b49296d8c4928d13aa28523370ae11a85aa41d7e6fe150f65bdd0f90d17",
-      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261208-2-02b777f3d6d21e82/CarPlay-20261208-2.apk"
+      "fileName": "CarPlay-20261209-7.apk",
+      "size": 16325274,
+      "sha256": "fab29a81093f30f0206764c2c2de513267a38545bba03a38f6914d344c997243",
+      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261209-7-0edf36cf65e2f4df/CarPlay-20261209-7.apk"
     },
     "oem": {
-      "fileName": "CarPlay-20261208-2-oem.apk",
-      "size": 16309122,
-      "sha256": "937c5edee75cba24e6ca13e5219c27c22b1b6d372656a100128d93f98ac5bfc3",
-      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261208-2-02b777f3d6d21e82/CarPlay-20261208-2-oem.apk"
+      "fileName": "CarPlay-20261209-7-oem.apk",
+      "size": 16325506,
+      "sha256": "ee9b65450eea2067bf68b5b39339e2dc24a5f4f3ae131529e1ce92bb718ae690",
+      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261209-7-0edf36cf65e2f4df/CarPlay-20261209-7-oem.apk"
     }
   },
   "installPassword": {
     "algo": "SHA-256",
-    "salt": "4d75b1b1f616a02330a6b3b48cc6d9fd",
-    "hash": "6061736d915b03c1ec1e41a01a514cf5fbc5f42a87cbbf0c25da6f0f6ea7a123",
+    "salt": "aa07f180c09902cfa888a12502a3b139",
+    "hash": "a4f2ff7f8b3cf1eb47b5854f3e412eaa71039a90d9d25553df3ce9db88ed7ced",
     "hint": "抖音搜干饭人大王，首页粉丝群获取密码"
   }
 }
