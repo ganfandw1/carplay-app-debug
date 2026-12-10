@@ -25,7 +25,7 @@
   },
   "installPassword": {
     "algo": "SHA-256",
-    "salt": "e021e19bac39561dc08700b7c405b114",
-    "hash": "fe6582e9482532bf0fa108ec7d9a3ac2cd2d4072f0d5732dd48f5916a9180679"
+    "salt": "1b42b84d04224bcdbef9fe901831429b",
+    "hash": "4315784836183504fe61f569a9c9efc2065c1ab50119d1f8abf235fac041e620"
   }
 }
