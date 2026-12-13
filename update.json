@@ -1,26 +1,26 @@
 {
   "packageName": "com.ganfandw.carplay",
-  "version": "20261213-1",
-  "versionCode": 2026121301,
-  "fileName": "CarPlay-20261213-1.apk",
-  "size": 16481849,
-  "sha256": "95865ee0087c06bfa52ce77600f06b0c0327faebe2c919d819c13181f05eb3ce",
-  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261213-1-18cbfae48c95527f/CarPlay-20261213-1.apk",
-  "note": "优化车机定位分享，支持在实时 GPS 和综合定位之间切换。\n新增 GPS 频率设置，可查看定位精度和实际发送频率。\n新增隧道定位辅助，GPS 信号中断时可按 iPhone 请求提供车速。",
-  "updatedAt": "2026-12-13 18:08:54",
-  "releasePage": "https://github.com/ganfandw2/carplay-app-debug/releases/tag/v20261213-1-18cbfae48c95527f",
+  "version": "20261213-2",
+  "versionCode": 2026121302,
+  "fileName": "CarPlay-20261213-2.apk",
+  "size": 16481841,
+  "sha256": "bc2fd3e91ae0cdd421deaf5fcabc0ce4c4ecef9893031b920aa60e26b7a5c2f5",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261213-2-d5f628b30dc57658/CarPlay-20261213-2.apk",
+  "note": "优化车机定位分享，支持在实时 GPS 和综合定位之间切换。\n新增 GPS 频率设置，可查看定位精度和实际发送频率。\n新增隧道定位辅助，GPS 信号中断时可按 iPhone 请求提供车速。\n优化银河 OS 无线连接时的 GPS 交接，减少蓝牙断开对定位的影响。\n修复车速先启用时 GPS 可能无法启动、系统时间回拨后定位中断的问题。\n优化水平精度显示和卫星定位信息上报。\n定位状态页可区分等待 Wi-Fi 通道、等待 iPhone 订阅和已发送位置。",
+  "updatedAt": "2026-12-13 23:00:05",
+  "releasePage": "https://github.com/ganfandw2/carplay-app-debug/releases/tag/v20261213-2-d5f628b30dc57658",
   "downloads": {
     "public": {
-      "fileName": "CarPlay-20261213-1.apk",
-      "size": 16481849,
-      "sha256": "95865ee0087c06bfa52ce77600f06b0c0327faebe2c919d819c13181f05eb3ce",
-      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261213-1-18cbfae48c95527f/CarPlay-20261213-1.apk"
+      "fileName": "CarPlay-20261213-2.apk",
+      "size": 16481841,
+      "sha256": "bc2fd3e91ae0cdd421deaf5fcabc0ce4c4ecef9893031b920aa60e26b7a5c2f5",
+      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261213-2-d5f628b30dc57658/CarPlay-20261213-2.apk"
     },
     "oem": {
-      "fileName": "CarPlay-20261213-1-oem.apk",
-      "size": 16482098,
-      "sha256": "561d11758d8871b5b51060fa97e0e7f0b0483fb28bece770825a28ba6b850f05",
-      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261213-1-18cbfae48c95527f/CarPlay-20261213-1-oem.apk"
+      "fileName": "CarPlay-20261213-2-oem.apk",
+      "size": 16482093,
+      "sha256": "20b0138bfdb7476b739819512fb2aa475d9728a2ee1cde2ed0d51b5c31b3367a",
+      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261213-2-d5f628b30dc57658/CarPlay-20261213-2-oem.apk"
     }
   },
   "installPassword": {
