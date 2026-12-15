@@ -1,26 +1,26 @@
 {
   "packageName": "com.ganfandw.carplay",
-  "version": "20261215-1",
-  "versionCode": 2026121501,
-  "fileName": "CarPlay-20261215-1.apk",
-  "size": 23034882,
-  "sha256": "93619a06cf2dedd8b13901a1d2460b45404b361631c9b4b7f03054120ca0efb8",
-  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261215-1-49c8ef694dd93f69/CarPlay-20261215-1.apk",
-  "note": "【仪表盘】\n- 新增弧形、圆形、二次元、EVA 四种内置表盘。\n- 新增自定义表盘包导入、预览、切换及覆盖升级。\n- 新增表盘会员授权功能。\n- 支持自定义壁纸、组件、文字及仪表位置和大小。\n- 新增三指上滑循环切换表盘。\n- 新增仪表启动自检动画。\n- 优化表盘编辑界面、弹窗及日期选择器。\n\n【模拟声浪】\n- 新增表盘专属模拟声浪，支持多种音色。\n- 支持双指下滑开启、双指上滑关闭。\n- 支持自定义音量、提示音及播放声道。\n- 优化声浪与转速、油门的实时联动和平滑过渡。\n\n【地图飞屏】\n- 新增地图缩放及显示位置调整。\n- 优化弧形表盘地图铺满效果及边缘虚化。\n- 修复切换表盘后地图黑屏、闪退消失的问题。\n- 优化地图、车模及轮速组件之间的显示逻辑。\n\n【车辆数据】\n- 新增 23、24 款星瑞独立车型适配。\n- 优化车速、转速、水温、油量及里程读取。\n- 修复轮速闪烁、方向盘角度反向及车门状态异常。\n- 新增油门踏板数据适配。\n- 修复圆形表盘水温及油量进度条显示异常。\n- 优化车辆服务异常断开后的自动恢复。\n\n【通话与连接】\n- 优化电话及微信语音通话中对方听到声音断续、音量偏小的问题。\n- 新增通话弱人声自动增强。\n- 新增部分银河 OS、Flyme Auto 车型方向盘长按语音键唤醒 Siri。\n- 优化无线连接稳定性。\n\n【系统与日志】\n- 新增车辆运行数据诊断记录。\n- 优化日志跨重启保存，新增车机服务异常独立记录。\n- 优化车机休眠、唤醒及无线连接诊断。",
-  "updatedAt": "2026-12-15 19:53:34",
-  "releasePage": "https://github.com/ganfandw2/carplay-app-debug/releases/tag/v20261215-1-49c8ef694dd93f69",
+  "version": "20261215-2",
+  "versionCode": 2026121502,
+  "fileName": "CarPlay-20261215-2.apk",
+  "size": 23035178,
+  "sha256": "ca60da234ce04aa4af6158ce65c2b4170e15cb63e441a697e6784034853d17ab",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261215-2-496d13c9edcadaa8/CarPlay-20261215-2.apk",
+  "note": "【仪表盘】\n- 新增弧形、圆形、二次元、EVA 四种内置表盘。\n- 新增自定义表盘包导入、预览、切换及覆盖升级。\n- 新增表盘会员授权功能。\n- 支持自定义壁纸、组件、文字及仪表位置和大小。\n- 新增三指上滑循环切换表盘。\n- 新增仪表启动自检动画。\n- 优化表盘编辑界面、弹窗及日期选择器。\n\n【模拟声浪】\n- 新增表盘专属模拟声浪，支持多种音色。\n- 支持双指下滑开启、双指上滑关闭。\n- 支持自定义音量、提示音及播放声道。\n- 优化声浪与转速、油门的实时联动和平滑过渡。\n\n【地图飞屏】\n- 新增地图缩放及显示位置调整。\n- 优化弧形表盘地图铺满效果及边缘虚化。\n- 修复切换表盘后地图黑屏、闪退消失的问题。\n- 优化地图、车模及轮速组件之间的显示逻辑。\n\n【车辆数据】\n- 新增 23、24 款星瑞独立车型适配。\n- 优化车速、转速、水温、油量及里程读取。\n- 修复轮速闪烁、方向盘角度反向及车门状态异常。\n- 新增油门踏板数据适配。\n- 修复圆形表盘水温及油量进度条显示异常。\n- 优化车辆服务异常断开后的自动恢复。\n- 修复 23 款星瑞启动后仪表缺少车速、转速和续航，里程及油量显示异常的问题。\n- 优化 23、24 款星瑞的仪表数据重连，减少断线后读数缺失。\n- 优化星瑞剩余续航较低时的仪表显示。\n\n【通话与连接】\n- 优化电话及微信语音通话中对方听到声音断续、音量偏小的问题。\n- 新增通话弱人声自动增强。\n- 新增部分银河 OS、Flyme Auto 车型方向盘长按语音键唤醒 Siri。\n- 优化无线连接稳定性。\n\n【系统与日志】\n- 新增车辆运行数据诊断记录。\n- 优化日志跨重启保存，新增车机服务异常独立记录。\n- 优化车机休眠、唤醒及无线连接诊断。",
+  "updatedAt": "2026-12-15 21:11:31",
+  "releasePage": "https://github.com/ganfandw2/carplay-app-debug/releases/tag/v20261215-2-496d13c9edcadaa8",
   "downloads": {
     "public": {
-      "fileName": "CarPlay-20261215-1.apk",
-      "size": 23034882,
-      "sha256": "93619a06cf2dedd8b13901a1d2460b45404b361631c9b4b7f03054120ca0efb8",
-      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261215-1-49c8ef694dd93f69/CarPlay-20261215-1.apk"
+      "fileName": "CarPlay-20261215-2.apk",
+      "size": 23035178,
+      "sha256": "ca60da234ce04aa4af6158ce65c2b4170e15cb63e441a697e6784034853d17ab",
+      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261215-2-496d13c9edcadaa8/CarPlay-20261215-2.apk"
     },
     "oem": {
-      "fileName": "CarPlay-20261215-1-oem.apk",
-      "size": 23035139,
-      "sha256": "fb1bea2dd084a0b4766f9b4dd812e791c531f2bf6bfaf881b4c709bbeca8d621",
-      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261215-1-49c8ef694dd93f69/CarPlay-20261215-1-oem.apk"
+      "fileName": "CarPlay-20261215-2-oem.apk",
+      "size": 23035415,
+      "sha256": "8f29338f999f90b7c9cffcd10d16824d2132aee2c4766ea1a7b09357a2f6eedf",
+      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261215-2-496d13c9edcadaa8/CarPlay-20261215-2-oem.apk"
     }
   },
   "installPassword": {
