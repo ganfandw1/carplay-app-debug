@@ -1,26 +1,26 @@
 {
   "packageName": "com.ganfandw.carplay",
-  "version": "20261215-2",
-  "versionCode": 2026121502,
-  "fileName": "CarPlay-20261215-2.apk",
-  "size": 23035178,
-  "sha256": "ca60da234ce04aa4af6158ce65c2b4170e15cb63e441a697e6784034853d17ab",
-  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261215-2-496d13c9edcadaa8/CarPlay-20261215-2.apk",
-  "note": "【仪表盘】\n- 新增弧形、圆形、二次元、EVA 四种内置表盘。\n- 新增自定义表盘包导入、预览、切换及覆盖升级。\n- 新增表盘会员授权功能。\n- 支持自定义壁纸、组件、文字及仪表位置和大小。\n- 新增三指上滑循环切换表盘。\n- 新增仪表启动自检动画。\n- 优化表盘编辑界面、弹窗及日期选择器。\n\n【模拟声浪】\n- 新增表盘专属模拟声浪，支持多种音色。\n- 支持双指下滑开启、双指上滑关闭。\n- 支持自定义音量、提示音及播放声道。\n- 优化声浪与转速、油门的实时联动和平滑过渡。\n\n【地图飞屏】\n- 新增地图缩放及显示位置调整。\n- 优化弧形表盘地图铺满效果及边缘虚化。\n- 修复切换表盘后地图黑屏、闪退消失的问题。\n- 优化地图、车模及轮速组件之间的显示逻辑。\n\n【车辆数据】\n- 新增 23、24 款星瑞独立车型适配。\n- 优化车速、转速、水温、油量及里程读取。\n- 修复轮速闪烁、方向盘角度反向及车门状态异常。\n- 新增油门踏板数据适配。\n- 修复圆形表盘水温及油量进度条显示异常。\n- 优化车辆服务异常断开后的自动恢复。\n- 修复 23 款星瑞启动后仪表缺少车速、转速和续航，里程及油量显示异常的问题。\n- 优化 23、24 款星瑞的仪表数据重连，减少断线后读数缺失。\n- 优化星瑞剩余续航较低时的仪表显示。\n\n【通话与连接】\n- 优化电话及微信语音通话中对方听到声音断续、音量偏小的问题。\n- 新增通话弱人声自动增强。\n- 新增部分银河 OS、Flyme Auto 车型方向盘长按语音键唤醒 Siri。\n- 优化无线连接稳定性。\n\n【系统与日志】\n- 新增车辆运行数据诊断记录。\n- 优化日志跨重启保存，新增车机服务异常独立记录。\n- 优化车机休眠、唤醒及无线连接诊断。",
-  "updatedAt": "2026-12-15 21:11:31",
-  "releasePage": "https://github.com/ganfandw2/carplay-app-debug/releases/tag/v20261215-2-496d13c9edcadaa8",
+  "version": "20261217-3",
+  "versionCode": 2026121703,
+  "fileName": "CarPlay-20261217-3.apk",
+  "size": 23985884,
+  "sha256": "4f089c3dc79595d453afc1f2df3b8d75da9317e135aae818aec4eecddead6fe2",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261217-3-6477bec724fabbb8/CarPlay-20261217-3.apk",
+  "note": "【新增功能】\n1. 新增 DSP 音乐调声器，支持普通模式、专业模式及自定义音效预设。\n2. 新增手机扫码上传任意文件到车机功能。\n3. 支持扫码直接导入表盘包和会员激活包，无需车机安装文件管理器。\n4. 新增弧形表盘主题，支持赤焰斜切、冰蓝折翼和经典弧形自由切换。\n5. 弧形表盘新增水温、剩余油量显示，支持居中方形地图和铺满弧形地图切换。\n6. 扩展表盘支持左右独立自定义图片及静态壁纸。\n7. 支持导航过程中实时调整高德原版转向指引卡片位置，无需重新连接。\n\n【优化与修复】\n8. 优化部分车机冷启动后无线 CarPlay 自动连接速度。\n9. 优化无线重连后音乐偶发卡顿、断续的问题。\n10. 修复 Flyme Auto 方向盘 OK 键无法正常暂停和恢复音乐的问题。\n11. 优化方向盘控制音乐后，CarPlay 播放状态不同步的问题。\n12. 优化高德导航开始时原版转向卡片位置不生效的问题。\n13. 优化部分车型仪表飞屏闪烁、地图黑屏及首次飞屏稳定性。\n14. 优化弧形表盘布局、地图显示面积及歌词显示位置。\n15. 优化银河 OS 魔改车机适配，改善车速、转速、挡位、里程及续航数据读取。\n16. 优化部分魔改车机跟随原车灯光切换日夜模式的逻辑。\n17. 修复部分车机因车辆服务异常导致软件卡死、无响应的问题。\n18. 兼容手机推送安装包文件名带 .apk.1 等数字后缀的情况，无需手动改名。",
+  "updatedAt": "2026-12-17 11:02:11",
+  "releasePage": "https://github.com/ganfandw2/carplay-app-debug/releases/tag/v20261217-3-6477bec724fabbb8",
   "downloads": {
     "public": {
-      "fileName": "CarPlay-20261215-2.apk",
-      "size": 23035178,
-      "sha256": "ca60da234ce04aa4af6158ce65c2b4170e15cb63e441a697e6784034853d17ab",
-      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261215-2-496d13c9edcadaa8/CarPlay-20261215-2.apk"
+      "fileName": "CarPlay-20261217-3.apk",
+      "size": 23985884,
+      "sha256": "4f089c3dc79595d453afc1f2df3b8d75da9317e135aae818aec4eecddead6fe2",
+      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261217-3-6477bec724fabbb8/CarPlay-20261217-3.apk"
     },
     "oem": {
-      "fileName": "CarPlay-20261215-2-oem.apk",
-      "size": 23035415,
-      "sha256": "8f29338f999f90b7c9cffcd10d16824d2132aee2c4766ea1a7b09357a2f6eedf",
-      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261215-2-496d13c9edcadaa8/CarPlay-20261215-2-oem.apk"
+      "fileName": "CarPlay-20261217-3-oem.apk",
+      "size": 23986130,
+      "sha256": "52bf1ce47bdf0875615be91e2f9f6ee4802243e78f5d8c750863dc13d496fa6b",
+      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261217-3-6477bec724fabbb8/CarPlay-20261217-3-oem.apk"
     }
   },
   "installPassword": {
