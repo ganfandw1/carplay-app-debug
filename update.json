@@ -1,26 +1,26 @@
 {
   "packageName": "com.ganfandw.carplay",
-  "version": "20261219-3",
-  "versionCode": 2026121903,
-  "fileName": "CarPlay-20261219-3.apk",
-  "size": 25795560,
-  "sha256": "53aabd6d49fffc29e9d50504823778010c4a2164a54f82c3fb4008d213554eda",
-  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261219-3-13c78dcaf8b0f4a3/CarPlay-20261219-3.apk",
-  "note": "【优化与修复】\n1. 未检测到可飞屏屏幕的设备，设置页不再显示“仪表投屏”和飞屏设置页面。\n2. 更新完成后弹窗提示完整重启车机使更新生效，可一键重启；未检测到可飞屏屏幕的设备不提示重启。",
-  "updatedAt": "2026-12-19 17:25:07",
-  "releasePage": "https://github.com/ganfandw2/carplay-app-debug/releases/tag/v20261219-3-13c78dcaf8b0f4a3",
+  "version": "20261219-4",
+  "versionCode": 2026121904,
+  "fileName": "CarPlay-20261219-4.apk",
+  "size": 25812004,
+  "sha256": "6fe7725164ef1adfca4766d7bc344a3a588c033c476b00be0f2c293e9196a03b",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261219-4-21813eb72898a6f4/CarPlay-20261219-4.apk",
+  "note": "【新增功能】\n1. 支持原车主动切屏接口的车机，仪表画面就绪后可自动飞屏，无需按方向盘 OK 键。\n\n【优化与修复】\n2. 未检测到可飞屏屏幕的设备不再显示仪表投屏设置。\n3. 支持飞屏的设备更新完成后会提示重启车机，并提供一键重启。\n4. 修复部分 23 款星瑞仪表水温不显示的问题。\n5. 修复无线 CarPlay 播放音乐和导航语音时断续卡顿的问题。\n6. 优化 Wi-Fi Direct 连接，连接 CarPlay 成功后再接管车机 Wi-Fi，断开后自动恢复。",
+  "updatedAt": "2026-12-19 20:20:40",
+  "releasePage": "https://github.com/ganfandw2/carplay-app-debug/releases/tag/v20261219-4-21813eb72898a6f4",
   "downloads": {
     "public": {
-      "fileName": "CarPlay-20261219-3.apk",
-      "size": 25795560,
-      "sha256": "53aabd6d49fffc29e9d50504823778010c4a2164a54f82c3fb4008d213554eda",
-      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261219-3-13c78dcaf8b0f4a3/CarPlay-20261219-3.apk"
+      "fileName": "CarPlay-20261219-4.apk",
+      "size": 25812004,
+      "sha256": "6fe7725164ef1adfca4766d7bc344a3a588c033c476b00be0f2c293e9196a03b",
+      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261219-4-21813eb72898a6f4/CarPlay-20261219-4.apk"
     },
     "oem": {
-      "fileName": "CarPlay-20261219-3-oem.apk",
-      "size": 25795795,
-      "sha256": "2025d758b54920e01ae24c19ba2c845ca23fec645013f625e3323d0ba220b377",
-      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261219-3-13c78dcaf8b0f4a3/CarPlay-20261219-3-oem.apk"
+      "fileName": "CarPlay-20261219-4-oem.apk",
+      "size": 25812234,
+      "sha256": "27cbea9fc7518f1f85cbba99cb1b84ac8b17209580af1347dfe29f3fae55680f",
+      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261219-4-21813eb72898a6f4/CarPlay-20261219-4-oem.apk"
     }
   },
   "installPassword": {
