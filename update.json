@@ -1,26 +1,26 @@
 {
   "packageName": "com.ganfandw.carplay",
-  "version": "20261220-2",
-  "versionCode": 2026122002,
-  "fileName": "CarPlay-20261220-2.apk",
-  "size": 25895513,
-  "sha256": "b3a97b0fbd035a4a5ef679ab024dec7f2a7dd3bb97222671b5e66579271d5af2",
-  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261220-2-4049ac2ba037e806/CarPlay-20261220-2.apk",
-  "note": "1. 优化部分 23 款星瑞的 CarPlay Ultra 兼容性，针对空调操作无响应、车况显示异常进行修复。保留原有配置的识别方式，兼容新装后默认选择的车型。\n2. 优化 CarPlay 断开后的 Wi-Fi 恢复，处理部分车机无法打开 Wi-Fi 或打开后连不上已保存网络的问题。\n3. 修复部分车机飞屏后只能显示原地图、切换其他表盘不生效的问题。\n4. 飞屏设置支持自定义未导航时的 TBT 提示文字，留空恢复「等待导航」。\n5. 支持单独导入六款 VIP 音乐表盘，可自定义歌词动效、字体、配色和背景。歌词来源仅限 CarPlay 原生和在线查询。",
-  "updatedAt": "2026-12-20 16:43:33",
-  "releasePage": "https://github.com/ganfandw2/carplay-app-debug/releases/tag/v20261220-2-4049ac2ba037e806",
+  "version": "20261220-3",
+  "versionCode": 2026122003,
+  "fileName": "CarPlay-20261220-3.apk",
+  "size": 25895516,
+  "sha256": "dcd91e0118e1abf34b0bb079f016144f7124a7903cbd11ab9edd1271c37d9730",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261220-3-096ba5bada195b26/CarPlay-20261220-3.apk",
+  "note": "1. 修复音乐表盘切换到在线查询后仍显示原生单句歌词的问题，改善播放中途打开表盘时的歌曲识别。\n2. 六款音乐表盘均支持在线同步歌词前后句。「跟随播放」可查看匹配平台和查询状态。已导入的表盘无需重新导入。\n3. 连接动画、普通连接页和断线重连页均支持三指下滑打开 CarPlay 设置。",
+  "updatedAt": "2026-12-20 18:41:29",
+  "releasePage": "https://github.com/ganfandw2/carplay-app-debug/releases/tag/v20261220-3-096ba5bada195b26",
   "downloads": {
     "public": {
-      "fileName": "CarPlay-20261220-2.apk",
-      "size": 25895513,
-      "sha256": "b3a97b0fbd035a4a5ef679ab024dec7f2a7dd3bb97222671b5e66579271d5af2",
-      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261220-2-4049ac2ba037e806/CarPlay-20261220-2.apk"
+      "fileName": "CarPlay-20261220-3.apk",
+      "size": 25895516,
+      "sha256": "dcd91e0118e1abf34b0bb079f016144f7124a7903cbd11ab9edd1271c37d9730",
+      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261220-3-096ba5bada195b26/CarPlay-20261220-3.apk"
     },
     "oem": {
-      "fileName": "CarPlay-20261220-2-oem.apk",
-      "size": 25895746,
-      "sha256": "3122bcb56dac7abfc587a473175cf197def009ff394e7c6c8643f06b22ebfbff",
-      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261220-2-4049ac2ba037e806/CarPlay-20261220-2-oem.apk"
+      "fileName": "CarPlay-20261220-3-oem.apk",
+      "size": 25895753,
+      "sha256": "8bc5a23cc40196a0ca8d5406fb3baa6d58159d2f8c1a1e30f32b19480ecac695",
+      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261220-3-096ba5bada195b26/CarPlay-20261220-3-oem.apk"
     }
   },
   "installPassword": {
