@@ -6,7 +6,7 @@
   "size": 25961047,
   "sha256": "7d33ca385cad8ef30eeab84a5f15a7ffc4bbcfdfdfc88636c39d703e699c2457",
   "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261222-9-e930904d4ef49fcd/CarPlay-20261222-9.apk",
-  "note": "1. 修复部分魔改车机的驾驶模式联动，补齐运动和经济状态。使用联动表盘时请选择「跟随车辆」。\n2. 多功能表盘 1.4 保留原五种声浪，新增宝马风格直六、柴油拖拉机、奶牛和怠速静音。直六可单独开关收油放炮。\n3. 请先更新 CarPlay，再覆盖导入对应的 1.4 会员 ZIP，无需删除旧包或解压。只更新应用不会给 1.3 包增加新声浪。\n下载 CarPlay 版多功能包 1.4  https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/multifunction-1.4/CarPlay-Multifunction-1.4-VIP.zip",
+  "note": "1. 修复部分魔改车机的驾驶模式联动，补齐运动和经济状态。使用联动表盘时请选择「跟随车辆」。\n2. 多功能表盘 1.4 保留原五种声浪，新增宝马风格直六、柴油拖拉机、奶牛和怠速静音。直六可单独开关收油放炮。\n3. 请先更新 CarPlay，再覆盖导入对应的 1.4 会员 ZIP，无需删除旧包或解压。只更新应用不会给 1.3 包增加新声浪。",
   "updatedAt": "2026-12-22 21:01:08",
   "releasePage": "https://github.com/ganfandw2/carplay-app-debug/releases/tag/v20261222-9-e930904d4ef49fcd",
   "downloads": {
