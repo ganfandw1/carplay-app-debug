@@ -1,26 +1,26 @@
 {
   "packageName": "com.ganfandw.carplay",
-  "version": "20261222-1",
-  "versionCode": 2026122201,
-  "fileName": "CarPlay-20261222-1.apk",
-  "size": 25928276,
-  "sha256": "0a7f5a8552e1fb4d6a51d763ee0f88980fe2e90f98b0825f99f8ca0616950d7b",
-  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261222-1-07bcffb50182fd49/CarPlay-20261222-1.apk",
-  "note": "修复表盘视频背景可能停在首帧、不播放的问题。确认挂入 P 挡且车速为零后，编辑预览和仪表会静音循环播放。",
-  "updatedAt": "2026-12-22 11:25:10",
-  "releasePage": "https://github.com/ganfandw2/carplay-app-debug/releases/tag/v20261222-1-07bcffb50182fd49",
+  "version": "20261222-2",
+  "versionCode": 2026122202,
+  "fileName": "CarPlay-20261222-2.apk",
+  "size": 25928265,
+  "sha256": "8d8fb176c724aa7705a61f68a8ce2f7d107ce885eb4f898eb6a642001c596f28",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261222-2-4a4dd584c53b63c1/CarPlay-20261222-2.apk",
+  "note": "表盘视频背景支持行驶中静音循环播放。选择视频后会提示驾驶安全风险，确认开启并应用后生效。已设置的视频可在编辑页开启或关闭行驶播放。",
+  "updatedAt": "2026-12-22 11:56:25",
+  "releasePage": "https://github.com/ganfandw2/carplay-app-debug/releases/tag/v20261222-2-4a4dd584c53b63c1",
   "downloads": {
     "public": {
-      "fileName": "CarPlay-20261222-1.apk",
-      "size": 25928276,
-      "sha256": "0a7f5a8552e1fb4d6a51d763ee0f88980fe2e90f98b0825f99f8ca0616950d7b",
-      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261222-1-07bcffb50182fd49/CarPlay-20261222-1.apk"
+      "fileName": "CarPlay-20261222-2.apk",
+      "size": 25928265,
+      "sha256": "8d8fb176c724aa7705a61f68a8ce2f7d107ce885eb4f898eb6a642001c596f28",
+      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261222-2-4a4dd584c53b63c1/CarPlay-20261222-2.apk"
     },
     "oem": {
-      "fileName": "CarPlay-20261222-1-oem.apk",
-      "size": 25928517,
-      "sha256": "44200895e29bd9fc176b7fa2f81845a68204f1fa8022ce5adfa5d0b32211a3f6",
-      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261222-1-07bcffb50182fd49/CarPlay-20261222-1-oem.apk"
+      "fileName": "CarPlay-20261222-2-oem.apk",
+      "size": 25928512,
+      "sha256": "86681bd1be020d7a4baf004a059723db54806d07c40228ae867f95a58e7d857b",
+      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261222-2-4a4dd584c53b63c1/CarPlay-20261222-2-oem.apk"
     }
   },
   "installPassword": {
