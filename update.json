@@ -1,26 +1,26 @@
 {
   "packageName": "com.ganfandw.carplay",
-  "version": "20261222-9",
-  "versionCode": 2026122209,
-  "fileName": "CarPlay-20261222-9.apk",
-  "size": 25961047,
-  "sha256": "7d33ca385cad8ef30eeab84a5f15a7ffc4bbcfdfdfc88636c39d703e699c2457",
-  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261222-9-e930904d4ef49fcd/CarPlay-20261222-9.apk",
-  "note": "1. 修复部分魔改车机的驾驶模式联动，补齐运动和经济状态。使用联动表盘时请选择「跟随车辆」。\n2. 多功能表盘 1.4 保留原五种声浪，新增宝马风格直六、柴油拖拉机、奶牛和怠速静音。直六可单独开关收油放炮。\n3. 请先更新 CarPlay，再覆盖导入对应的 1.4 会员 ZIP，无需删除旧包或解压。只更新应用不会给 1.3 包增加新声浪。",
-  "updatedAt": "2026-12-22 21:01:08",
-  "releasePage": "https://github.com/ganfandw2/carplay-app-debug/releases/tag/v20261222-9-e930904d4ef49fcd",
+  "version": "20261222-10",
+  "versionCode": 2026122210,
+  "fileName": "CarPlay-20261222-10.apk",
+  "size": 25961037,
+  "sha256": "02d7de064364837953c247872f43acb6cc222ea80d1c81327da0bbabe85f33db",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261222-10-d471365b0bc448ee/CarPlay-20261222-10.apk",
+  "note": "修复部分银河 OS 车机行驶时原车空导航帧干扰 CarPlay 仪表飞屏、导致画面反复闪烁的问题。",
+  "updatedAt": "2026-12-22 21:11:14",
+  "releasePage": "https://github.com/ganfandw2/carplay-app-debug/releases/tag/v20261222-10-d471365b0bc448ee",
   "downloads": {
     "public": {
-      "fileName": "CarPlay-20261222-9.apk",
-      "size": 25961047,
-      "sha256": "7d33ca385cad8ef30eeab84a5f15a7ffc4bbcfdfdfc88636c39d703e699c2457",
-      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261222-9-e930904d4ef49fcd/CarPlay-20261222-9.apk"
+      "fileName": "CarPlay-20261222-10.apk",
+      "size": 25961037,
+      "sha256": "02d7de064364837953c247872f43acb6cc222ea80d1c81327da0bbabe85f33db",
+      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261222-10-d471365b0bc448ee/CarPlay-20261222-10.apk"
     },
     "oem": {
-      "fileName": "CarPlay-20261222-9-oem.apk",
-      "size": 25961278,
-      "sha256": "bbc465347e48761b410630b1e62afb42b539da4baaf69766c952eb57bc74a060",
-      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261222-9-e930904d4ef49fcd/CarPlay-20261222-9-oem.apk"
+      "fileName": "CarPlay-20261222-10-oem.apk",
+      "size": 25961281,
+      "sha256": "a0bfb74ca3f391e75e7ff5dde446f9b461df44720e378874fb02b9af83d7fd54",
+      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261222-10-d471365b0bc448ee/CarPlay-20261222-10-oem.apk"
     }
   },
   "installPassword": {
