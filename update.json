@@ -1,26 +1,26 @@
 {
   "packageName": "com.ganfandw.carplay",
-  "version": "20261222-7",
-  "versionCode": 2026122207,
-  "fileName": "CarPlay-20261222-7.apk",
-  "size": 25961053,
-  "sha256": "08df5750a8da470ffbaace200196298c250a83f8d3438e269ae6faf011060f75",
-  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261222-7-4c63994f4f48f2d7/CarPlay-20261222-7.apk",
-  "note": "1. 修复部分银河 OS 车机切换驾驶模式后，联动表盘仍停留在原样式的问题。选择「跟随车辆」后，原接口不可用时改为读取原车当前模式。\n2. 设置中移除「阿斯顿马丁 Ultra」选项，保留普通 Ultra 和已保存的配置。",
-  "updatedAt": "2026-12-22 17:42:56",
-  "releasePage": "https://github.com/ganfandw2/carplay-app-debug/releases/tag/v20261222-7-4c63994f4f48f2d7",
+  "version": "20261222-8",
+  "versionCode": 2026122208,
+  "fileName": "CarPlay-20261222-8.apk",
+  "size": 25961036,
+  "sha256": "65ed4881c9327868507497c7db1cbe77fbb1df4f711ffa375e4e7ffa5b384ed5",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261222-8-8ccd8b2dc64724f0/CarPlay-20261222-8.apk",
+  "note": "1. 修复部分银河 OS 车机在原车导航清屏后，CarPlay 仪表画面被收回的问题。飞屏已接管时，识别同一导航进程连续发出的空帧、清零和收屏指令。保留正常通话和主动退出飞屏。\n2. 同时安装 GEE 表盘时，请一并更新至 20261222-9 或更高版本。更新后请停车并完整重启车机，让新服务生效。",
+  "updatedAt": "2026-12-22 18:18:06",
+  "releasePage": "https://github.com/ganfandw2/carplay-app-debug/releases/tag/v20261222-8-8ccd8b2dc64724f0",
   "downloads": {
     "public": {
-      "fileName": "CarPlay-20261222-7.apk",
-      "size": 25961053,
-      "sha256": "08df5750a8da470ffbaace200196298c250a83f8d3438e269ae6faf011060f75",
-      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261222-7-4c63994f4f48f2d7/CarPlay-20261222-7.apk"
+      "fileName": "CarPlay-20261222-8.apk",
+      "size": 25961036,
+      "sha256": "65ed4881c9327868507497c7db1cbe77fbb1df4f711ffa375e4e7ffa5b384ed5",
+      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261222-8-8ccd8b2dc64724f0/CarPlay-20261222-8.apk"
     },
     "oem": {
-      "fileName": "CarPlay-20261222-7-oem.apk",
-      "size": 25961294,
-      "sha256": "2adff27fe76f53de2c2626c2e337aa070cbc31e8a79972106f2dc7ac78304f8f",
-      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261222-7-4c63994f4f48f2d7/CarPlay-20261222-7-oem.apk"
+      "fileName": "CarPlay-20261222-8-oem.apk",
+      "size": 25961282,
+      "sha256": "7e35f243af1e487f638325d9975c28e9357739ec28d77c3d71dfd24430870c04",
+      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261222-8-8ccd8b2dc64724f0/CarPlay-20261222-8-oem.apk"
     }
   },
   "installPassword": {
