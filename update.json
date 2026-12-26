@@ -6,7 +6,7 @@
   "size": 26059502,
   "sha256": "cfdf1f758861857c1d2a9294ffcebfdd722795fdef6c0be43dcb2c7d9c623e91",
   "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261226-9-7e27e1d778f06632/CarPlay-20261226-9.apk",
-  "note": "支持表盘跟随专辑封面取色，新增导航时自动切换地图的组件能力。",
+  "note": "修复一些已知问题。",
   "updatedAt": "2026-12-26 20:44:07",
   "releasePage": "https://github.com/ganfandw2/carplay-app-debug/releases/tag/v20261226-9-7e27e1d778f06632",
   "downloads": {
