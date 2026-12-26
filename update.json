@@ -1,26 +1,26 @@
 {
   "packageName": "com.ganfandw.carplay",
-  "version": "20261226-5",
-  "versionCode": 2026122605,
-  "fileName": "CarPlay-20261226-5.apk",
-  "size": 26010349,
-  "sha256": "29932b39ed4e60cd5b575aeeaf90c4775a8b2555c71e8165f65e65add79caf92",
-  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261226-5-25c39d929bfdfd48/CarPlay-20261226-5.apk",
+  "version": "20261226-7",
+  "versionCode": 2026122607,
+  "fileName": "CarPlay-20261226-7.apk",
+  "size": 26043125,
+  "sha256": "388fc0c7a1407ac155cef4df0a38a78cd58998d053fd42e109908e5a85eb3687",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261226-7-6368294aab9a4935/CarPlay-20261226-7.apk",
   "note": "修复一些bug",
-  "updatedAt": "2026-12-26 12:25:39",
-  "releasePage": "https://github.com/ganfandw2/carplay-app-debug/releases/tag/v20261226-5-25c39d929bfdfd48",
+  "updatedAt": "2026-12-26 13:25:13",
+  "releasePage": "https://github.com/ganfandw2/carplay-app-debug/releases/tag/v20261226-7-6368294aab9a4935",
   "downloads": {
     "public": {
-      "fileName": "CarPlay-20261226-5.apk",
-      "size": 26010349,
-      "sha256": "29932b39ed4e60cd5b575aeeaf90c4775a8b2555c71e8165f65e65add79caf92",
-      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261226-5-25c39d929bfdfd48/CarPlay-20261226-5.apk"
+      "fileName": "CarPlay-20261226-7.apk",
+      "size": 26043125,
+      "sha256": "388fc0c7a1407ac155cef4df0a38a78cd58998d053fd42e109908e5a85eb3687",
+      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261226-7-6368294aab9a4935/CarPlay-20261226-7.apk"
     },
     "oem": {
-      "fileName": "CarPlay-20261226-5-oem.apk",
-      "size": 26010592,
-      "sha256": "abdcefa01787ea8c672b1d43d77dc19b90035227ea5a46c1c2d0c198e2dcc7e9",
-      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261226-5-25c39d929bfdfd48/CarPlay-20261226-5-oem.apk"
+      "fileName": "CarPlay-20261226-7-oem.apk",
+      "size": 26043351,
+      "sha256": "971f3da9881ee5dfd8512fa8e21da04b00021c87f6b123daaa0062215ffac9b4",
+      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261226-7-6368294aab9a4935/CarPlay-20261226-7-oem.apk"
     }
   },
   "installPassword": {
