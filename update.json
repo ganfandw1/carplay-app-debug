@@ -1,26 +1,26 @@
 {
   "packageName": "com.ganfandw.carplay",
-  "version": "20261226-3",
-  "versionCode": 2026122603,
-  "fileName": "CarPlay-20261226-3.apk",
-  "size": 25993964,
-  "sha256": "744959b72118df73429f00403046680641fd9c3d6abca51c97aeff3b21634072",
-  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261226-3-6182bf4b39739fc2/CarPlay-20261226-3.apk",
-  "note": "表盘音乐律动优先使用真实播放频谱。车机无法输出频谱时，支持按表盘设置在音乐播放期间自动模拟。可在组件中选择仅使用真实频谱。",
-  "updatedAt": "2026-12-26 09:37:09",
-  "releasePage": "https://github.com/ganfandw2/carplay-app-debug/releases/tag/v20261226-3-6182bf4b39739fc2",
+  "version": "20261226-4",
+  "versionCode": 2026122604,
+  "fileName": "CarPlay-20261226-4.apk",
+  "size": 25993969,
+  "sha256": "34a8808f56e19438d2911e934a67f9e27ea4ee643c042eba130c0f798b6f9fdf",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261226-4-012c1816dc56df74/CarPlay-20261226-4.apk",
+  "note": "优化银河 OS 上手机原版导航指引的顶部居中显示。高德开始导航或带导航连接时，仪表显示地图并收到首条转向信息后，自动再次应用已保存的居中位置。",
+  "updatedAt": "2026-12-26 11:04:13",
+  "releasePage": "https://github.com/ganfandw2/carplay-app-debug/releases/tag/v20261226-4-012c1816dc56df74",
   "downloads": {
     "public": {
-      "fileName": "CarPlay-20261226-3.apk",
-      "size": 25993964,
-      "sha256": "744959b72118df73429f00403046680641fd9c3d6abca51c97aeff3b21634072",
-      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261226-3-6182bf4b39739fc2/CarPlay-20261226-3.apk"
+      "fileName": "CarPlay-20261226-4.apk",
+      "size": 25993969,
+      "sha256": "34a8808f56e19438d2911e934a67f9e27ea4ee643c042eba130c0f798b6f9fdf",
+      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261226-4-012c1816dc56df74/CarPlay-20261226-4.apk"
     },
     "oem": {
-      "fileName": "CarPlay-20261226-3-oem.apk",
-      "size": 25994197,
-      "sha256": "ecba0f4bb562450046ba808d42e2341201b8016d1d6dcf36fc574836f0941b6d",
-      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261226-3-6182bf4b39739fc2/CarPlay-20261226-3-oem.apk"
+      "fileName": "CarPlay-20261226-4-oem.apk",
+      "size": 25994207,
+      "sha256": "2ca3cf7f16baacf1595e35585cd029a0990b5f06d8b12c3694fa56870fac4839",
+      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261226-4-012c1816dc56df74/CarPlay-20261226-4-oem.apk"
     }
   },
   "installPassword": {
