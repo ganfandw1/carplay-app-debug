@@ -1,26 +1,26 @@
 {
   "packageName": "com.ganfandw.carplay",
-  "version": "20261231-6",
-  "versionCode": 2026123106,
-  "fileName": "CarPlay-20261231-6.apk",
-  "size": 26092457,
-  "sha256": "1630feeb99c1858426f2375561b9a4caf2a2b56127616dac4b2c03ae357a59fe",
-  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261231-6-a91e59ee16b27cdf/CarPlay-20261231-6.apk",
-  "note": "自定义表盘支持调整文字大小。导入支持字号设置的表盘包后，可在组件设置中选择字号并保存。",
-  "updatedAt": "2026-12-31 19:13:49",
-  "releasePage": "https://github.com/ganfandw2/carplay-app-debug/releases/tag/v20261231-6-a91e59ee16b27cdf",
+  "version": "20261231-7",
+  "versionCode": 2026123107,
+  "fileName": "CarPlay-20261231-7.apk",
+  "size": 26092456,
+  "sha256": "db505120403964190f388ae6794b641eb38b3d995ca0567e0dfd4081ea2ed780",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261231-7-a112d570fdce668e/CarPlay-20261231-7.apk",
+  "note": "修复一些 bug",
+  "updatedAt": "2026-12-31 19:22:20",
+  "releasePage": "https://github.com/ganfandw2/carplay-app-debug/releases/tag/v20261231-7-a112d570fdce668e",
   "downloads": {
     "public": {
-      "fileName": "CarPlay-20261231-6.apk",
-      "size": 26092457,
-      "sha256": "1630feeb99c1858426f2375561b9a4caf2a2b56127616dac4b2c03ae357a59fe",
-      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261231-6-a91e59ee16b27cdf/CarPlay-20261231-6.apk"
+      "fileName": "CarPlay-20261231-7.apk",
+      "size": 26092456,
+      "sha256": "db505120403964190f388ae6794b641eb38b3d995ca0567e0dfd4081ea2ed780",
+      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261231-7-a112d570fdce668e/CarPlay-20261231-7.apk"
     },
     "oem": {
-      "fileName": "CarPlay-20261231-6-oem.apk",
-      "size": 26092697,
-      "sha256": "d0553e76dfd2fa4b16d1371bd01797fce23531ee08de73a959cd267f2ad464a7",
-      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261231-6-a91e59ee16b27cdf/CarPlay-20261231-6-oem.apk"
+      "fileName": "CarPlay-20261231-7-oem.apk",
+      "size": 26092681,
+      "sha256": "71dfd65a2d9ce929a1bf03d0f4d297108c2d1f5801412a7757dca4b6a1d1055a",
+      "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261231-7-a112d570fdce668e/CarPlay-20261231-7-oem.apk"
     }
   },
   "installPassword": {
