@@ -6,7 +6,7 @@
   "size": 26092474,
   "sha256": "89decfccb3fb142a018cc773bfbe62b34ae36c27a5da692c893ea5b5b7973f92",
   "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/carplay-app-debug/releases/download/v20261231-8-84a83b4c97edc18f/CarPlay-20261231-8.apk",
-  "note": "支持新版表盘独立调整悬浮歌词的位置、大小、渐变和动效，优化自选视频的亮度。",
+  "note": "修复一些bug",
   "updatedAt": "2026-12-31 21:38:35",
   "releasePage": "https://github.com/ganfandw2/carplay-app-debug/releases/tag/v20261231-8-84a83b4c97edc18f",
   "downloads": {
